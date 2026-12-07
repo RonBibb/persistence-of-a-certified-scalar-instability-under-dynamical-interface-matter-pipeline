@@ -10,7 +10,7 @@ Public pipeline companion to the private paper project. This repository is check
 - [Qualified exact-Fraction verifier](docs/kinetic-verifier/README.md).
 - [Reproducibility boundaries and commands](docs/REPRODUCIBILITY.md).
 
-The current PDFs are the identified author preprint v1.1.0, fixed by tag `paper-a-preprint-v1.1.0`. The reserved DOI is 10.5281/zenodo.24942888; Zenodo publication remains with the author. See the [revision description](manuscript/README.md). The previously submitted files retain their original names and bytes. The `pre-cleanup-20261027` tag preserves the preceding publication layout. Editable manuscript/TeX, bibliography, image sources, agent records, referee ZIP and journal materials are held in the private parent.
+The current PDFs are the identified author preprint v1.1.0, fixed by tag `paper-a-preprint-v1.1.0`. The preprint is published on Zenodo at [10.5281/zenodo.24942888](https://doi.org/10.5281/zenodo.24942888). See the [revision description](manuscript/README.md). The previously submitted files retain their original names and bytes. The `pre-cleanup-20261027` tag preserves the preceding publication layout. Editable manuscript/TeX, bibliography, image sources, agent records, referee ZIP and journal materials are held in the private parent.
 
 Scientific source/data remain intact under `data/`, including all failed and superseded L001 runs. `src/l001/experiments/` is a relative entry into `data/raw/l001/experiments/`, not a second dataset. Numerical JSON/arrays use Git LFS: retrieve those objects before checking the data. The historical scientific archive is pinned at `f135faa390af8cf7f497e96407a03cae052662e7`; publication commits identify subsequent documents and qualified checking routes.
 

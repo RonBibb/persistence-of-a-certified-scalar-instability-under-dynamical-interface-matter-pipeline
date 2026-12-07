@@ -6,7 +6,7 @@
 
 These reading copies match the author's `20261207_analytic_complete_count_and_signed_index` revision and are fixed by tag `paper-a-preprint-v1.1.0`. Ronald Bibb's ORCID is [0009-0004-1153-2464](https://orcid.org/0009-0004-1153-2464).
 
-The article and supplement have reserved Zenodo DOI **10.5281/zenodo.24942888**. The new Zenodo version is staged for the author's review and is registered when the author publishes it. The preceding published v1.0.1 is [10.5281/zenodo.24515553](https://doi.org/10.5281/zenodo.24515553). This is an author preprint, not a peer-reviewed journal publication.
+The article and supplement were published on Zenodo on 7 December 2026 under DOI [10.5281/zenodo.24942888](https://doi.org/10.5281/zenodo.24942888). The published file checksums match these reading copies. The preceding published v1.0.1 is [10.5281/zenodo.24515553](https://doi.org/10.5281/zenodo.24515553). This is an author preprint, not a peer-reviewed journal publication.
 
 ## Changes from v1.0.1
 
